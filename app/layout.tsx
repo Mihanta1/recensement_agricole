@@ -27,3 +27,4 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     </html>
   );
 }
+export const viewport = { themeColor: "#f69c3b" };

@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
+/* Thème sombre façon Material UI (gris solides, sans transparence) */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --background: #121212;
+  --foreground: #e6e6e6;
+  --surface: #1e1e1e;
+  --input: #2a2a2a;
+  --border: #333333;
+  --muted: #b0b0b0;
+  --accent: #f69c3b;
+  --accent-hover: #fbb25f;
+  --accent-foreground: #1a0f00;
+  --accent-soft: #3a2a14;
+  --accent-soft-foreground: #fbbf77;
+  --success: #66bb6a;
+  --success-soft: #1f3a26;
+  --danger: #f48fb1;
+  --danger-soft: #3d1f2a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-surface: var(--surface);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-soft-foreground: var(--accent-soft-foreground);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html,
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
 }
