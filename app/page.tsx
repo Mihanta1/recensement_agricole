@@ -164,9 +164,6 @@ export default function HomePage() {
         <header className="overflow-hidden rounded-2xl border border-border bg-surface shadow-sm">
           <div className="flex flex-col gap-5 p-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <span className="inline-flex items-center rounded-full  px-3 py-1 text-xs font-semibold text-accent-soft-foreground">
-                PWA Offline First • IndexedDB + PostgreSQL
-              </span>
               <h1 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
                 Recensement des Agriculteurs
               </h1>

@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Thème sombre façon Material UI (gris solides, sans transparence) */
+
 :root {
   color-scheme: dark;
   --background: #121212;
